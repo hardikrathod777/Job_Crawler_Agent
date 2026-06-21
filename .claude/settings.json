@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell*)",
+      "Bash(git *)",
+      "Read(*)",
+      "Write(reports/*)",
+      "Glob(*)",
+      "Grep(*)",
+      "WebFetch(domain:www.glassdoor.com)",
+      "WebFetch(domain:www.ziprecruiter.com)",
+      "WebFetch(domain:www.glassdoor.co.in)",
+      "WebFetch(domain:careers.rapid7.com)",
+      "WebFetch(domain:careers.cognizant.com)",
+      "WebFetch(domain:www.linkedin.com)",
+      "WebFetch(domain:offcampusjobs4u.com)",
+      "WebFetch(domain:freshershunt.in)",
+      "WebFetch(domain:wellfound.com)",
+      "WebFetch(domain:in.indeed.com)"
+    ]
+  }
+}

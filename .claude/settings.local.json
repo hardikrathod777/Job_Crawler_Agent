@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ca.linkedin.com)",
+      "WebFetch(domain:in.linkedin.com)",
+      "WebFetch(domain:weworkremotely.com)",
+      "WebFetch(domain:www.indeed.com)",
+      "WebSearch",
+      "WebFetch(domain:arc.dev)",
+      "WebFetch(domain:www.naukri.com)",
+      "WebFetch(domain:remoteok.com)",
+      "WebFetch(domain:internshala.com)",
+      "WebFetch(domain:www.remoterocketship.com)",
+      "WebFetch(domain:builtin.com)",
+      "WebFetch(domain:bebee.com)",
+      "WebFetch(domain:careers.joveo.com)",
+      "WebFetch(domain:www.jobberman.com)"
+    ]
+  }
+}
